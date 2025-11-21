@@ -1,0 +1,129 @@
+/* ESTILO GENERAL */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f4f7;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* TÍTULO */
+h1 {
+    background-color: #9b253e;
+    color: white;
+    width: 100%;
+    padding: 25px 0;
+    text-align: center;
+    margin: 0;
+    font-size: 28px;
+}
+
+/* CONTENEDOR */
+.container {
+    width: 90%;
+    max-width: 500px;
+    background: white;
+    margin-top: 25px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* LABEL */
+label {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* SELECT */
+select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+/* BOTONES */
+button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 12px;
+}
+
+/* Botón meter dinero */
+#btnGuardar {
+    background-color: #984659;
+    color: white;
+}
+
+#btnGuardar:hover {
+    background-color: #c88dc4;
+}
+
+/* Botón retirar */
+#btnRetirar {
+    background-color: #e68c89;
+    color: white;
+}
+
+#btnRetirar:hover {
+    background-color: #b62322;
+}
+
+/* TOTAL */
+.total-box {
+    text-align: center;
+    font-size: 22px;
+    margin-top: 20px;
+    font-weight: bold;
+    color: #6dc584;
+}
+
+/* TABLA */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 18px;
+}
+
+table th, table td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #e2d0d0;
+    font-size: 15px;
+}
+
+table th {
+    background-color: #f2d6d9;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 22px;
+        padding: 20px;
+    }
+
+    .container {
+        padding: 18px;
+    }
+
+    button {
+        font-size: 16px;
+        padding: 13px;
+    }
+
+    table th, table td {
+        font-size: 14px;
+    }
+}
